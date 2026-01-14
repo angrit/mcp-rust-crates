@@ -21,4 +21,7 @@ builder.Services
 
 var app = builder.Build();
 
+// Test
+// await app.Services.GetRequiredService<IRustPackageService>().GetPackages("reqwest");
+
 await app.RunAsync();
